@@ -839,6 +839,10 @@ AVANT = {"site-internet-vtc": "devenir-chauffeur-vtc-etapes", "site-internet-tax
   "site-internet-traiteur": "devenir-traiteur-etapes", "site-internet-creation-entreprise": "creer-son-entreprise-checklist",
   "site-internet-auto-entrepreneur": "auto-entrepreneur-site-internet",
   "site-internet-bijouterie": "ouvrir-une-bijouterie-etapes", "site-internet-infirmier-liberal": "devenir-infirmier-liberal-etapes"}
+AVANT_PLUS = {"site-internet-restaurant": ["ouvrir-un-fast-food-snack-etapes", "ouvrir-un-food-truck-etapes"],
+  "site-internet-coiffeur-institut-beaute": ["ouvrir-un-barbershop-etapes", "ouvrir-institut-de-beaute-etapes", "devenir-prothesiste-ongulaire-onglerie"],
+  "site-internet-location-demenagement": ["creer-entreprise-demenagement-etapes"],
+  "site-internet-garage": ["ouvrir-centre-controle-technique-etapes"]}
 def guide(p):
     from articles import ARTICLES
     g = GUIDES.get(p.get("k"))
@@ -850,6 +854,9 @@ def guide(p):
     if g2:
         b = next((x for x in ARTICLES if x["slug"] == g2), None)
         if b: parts.append(f'{"Vous n\'avez pas encore ouvert ? " if g else "À lire : "}<a href="/conseils/{g2}/">{e(b["title"])}</a>')
+    for g3 in AVANT_PLUS.get(p.get("slug"), []):  # 28/11/2026 : autres guides « comment ouvrir » proches du métier
+        c = next((x for x in ARTICLES if x["slug"] == g3), None)
+        if c: parts.append(f'Aussi : <a href="/conseils/{g3}/">{e(c["title"])}</a>')
     return f'<p style="margin-top:18px">{"<br>".join(parts)}</p>' if parts else ""
 
 def why(p):
