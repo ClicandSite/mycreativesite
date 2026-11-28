@@ -804,7 +804,7 @@ LOGO = '<img class="logo-mark" src="/img/logo-m.png" width="34" height="34" alt=
 ICON_ACC = '<svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="7" r="3.2" stroke="currentColor" stroke-width="1.7"/><path d="M3.8 16.6c1.1-2.9 3.4-4.3 6.2-4.3s5.1 1.4 6.2 4.3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>'
 HEADER = (f'<div class="wrap"><a class="logo" href="/" aria-label="MyCreativeSite, accueil">{LOGO}<span>My<i>creativesite</i></span></a>'
           f'<nav class="nav"><a class="acc" href="/espace/" aria-label="Espace client : se connecter">{ICON_ACC}<span>Espace client</span></a>'
-          '<a class="btn sm" href="/#commande">Je veux mon site</a></nav></div>')
+          '<a class="btn sm" href="/#commande">Maquette gratuite</a></nav></div>')
 ARGS = ('<div class="args">'
   '<div><span class="ai"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.2-3 7.6-7 9-4-1.4-7-4.8-7-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span><b>Sans engagement</b><span>Vous arrêtez quand vous voulez.</span></div>'
   '<div><span class="ai"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg></span><b>Domaine à votre nom</b><span>Hébergement et domaine inclus.</span></div>'
@@ -962,7 +962,7 @@ def page(p):
     <span class="eyebrow">{eyebrow}</span>
     <h1>{e(p["h1"])}</h1>
     <p class="lead">{e(p["lead"])}</p>
-    <div class="ctas"><a class="btn" href="/#commande">Je veux mon site</a>{demo}</div>
+    <div class="ctas"><a class="btn" href="/#commande">Recevoir ma maquette gratuite</a>{demo}</div>
     {ARGS}
   </div>
   {visual}
@@ -986,7 +986,7 @@ def page(p):
   {cities}
 </div></section>
 <section style="padding-top:0"><div class="wrap">
-  <div class="cta"><div><h2>Votre site en ligne en 48 heures</h2><p>Rien n'est facturé avant que vous ayez validé votre site.</p></div><a class="btn" href="/#commande">Je veux mon site</a></div>
+  <div class="cta"><div><h2>Votre maquette gratuite, en ligne en 48 heures</h2><p>Aperçu 100 % gratuit, sans carte bancaire : rien n'est facturé avant que vous ayez validé votre site.</p></div><a class="btn" href="/#commande">Recevoir ma maquette gratuite</a></div>
 </div></section>
 </main>
 <footer><div class="wrap"><span style="display:inline-flex;align-items:center;gap:8px"><img src="/img/m-badge.webp" alt="" width="20" height="20" style="width:20px;height:20px">© 2026 MyCreativeSite</span><nav><a href="/">Accueil</a><a href="/conseils/">Conseils</a><a href="/realisations/">Réalisations</a><a href="/landing-page/">Landing page</a><a href="/a-propos/">À propos</a><a href="/mentions-legales.html">Mentions légales</a><a href="/confidentialite/">Confidentialité</a><a href="/cgv.html">CGV</a><a href="https://www.instagram.com/mycreativesite.fr/" target="_blank" rel="noopener me">Instagram</a><span style="user-select:all">contact@mycreativesite.fr</span></nav></div></footer>
@@ -1128,7 +1128,7 @@ def build_help():
 <ul><li>Envoyez-nous un mail à <b>contact@mycreativesite.fr</b> quand c'est fait : nous vérifions et activons le cadenas HTTPS (gratuit, automatique).</li>
 <li>Vos adresses e-mail sur ce domaine ne sont pas touchées : ne modifiez pas les lignes <b>MX</b>.</li>
 <li>Vous ne trouvez pas ? Donnez-nous un accès « technique » à votre espace, ou appelez votre fournisseur : la demande « ajouter des enregistrements A et CNAME » est classique.</li></ul>
-<div class="box"><div><b>Vous n'avez pas encore de nom de domaine ?</b><br>Nous le réservons pour vous, il est inclus dans toutes les formules.</div><a class="btn" href="/#commande">Je veux mon site</a></div>
+<div class="box"><div><b>Vous n'avez pas encore de nom de domaine ?</b><br>Nous le réservons pour vous, il est inclus dans toutes les formules.</div><a class="btn" href="/#commande">Recevoir ma maquette gratuite</a></div>
 </article>"""
     ld = [{"@context":"https://schema.org","@type":"HowTo","name":"Relier son nom de domaine à son site MyCreativeSite","inLanguage":"fr-FR",
            "step":[{"@type":"HowToStep","text":"Ouvrir la zone DNS du nom de domaine chez son fournisseur."},
