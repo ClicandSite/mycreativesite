@@ -838,7 +838,8 @@ AVANT = {"site-internet-vtc": "devenir-chauffeur-vtc-etapes", "site-internet-tax
   "site-internet-fleuriste": "ouvrir-une-boutique-de-fleuriste", "site-internet-photographe": "devenir-photographe-independant",
   "site-internet-traiteur": "devenir-traiteur-etapes", "site-internet-creation-entreprise": "creer-son-entreprise-checklist",
   "site-internet-auto-entrepreneur": "auto-entrepreneur-site-internet",
-  "site-internet-bijouterie": "ouvrir-une-bijouterie-etapes", "site-internet-infirmier-liberal": "devenir-infirmier-liberal-etapes"}
+  "site-internet-bijouterie": "ouvrir-une-bijouterie-etapes", "site-internet-infirmier-liberal": "devenir-infirmier-liberal-etapes",
+  "site-internet-kinesitherapeute": "devenir-kinesitherapeute-liberal-etapes"}
 AVANT_PLUS = {"site-internet-restaurant": ["ouvrir-un-fast-food-snack-etapes", "ouvrir-un-food-truck-etapes"],
   "site-internet-coiffeur-institut-beaute": ["ouvrir-un-barbershop-etapes", "ouvrir-institut-de-beaute-etapes", "devenir-prothesiste-ongulaire-onglerie"],
   "site-internet-location-demenagement": ["creer-entreprise-demenagement-etapes"],
