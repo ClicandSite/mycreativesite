@@ -843,7 +843,9 @@ AVANT = {"site-internet-vtc": "devenir-chauffeur-vtc-etapes", "site-internet-tax
 AVANT_PLUS = {"site-internet-restaurant": ["ouvrir-un-fast-food-snack-etapes", "ouvrir-un-food-truck-etapes"],
   "site-internet-coiffeur-institut-beaute": ["ouvrir-un-barbershop-etapes", "ouvrir-institut-de-beaute-etapes", "devenir-prothesiste-ongulaire-onglerie"],
   "site-internet-location-demenagement": ["creer-entreprise-demenagement-etapes"],
-  "site-internet-garage": ["ouvrir-centre-controle-technique-etapes"]}
+  "site-internet-garage": ["ouvrir-centre-controle-technique-etapes"],
+  "site-internet-evenementiel": ["devenir-wedding-planner-etapes"], "site-internet-chambres-d-hotes-gite": ["creer-conciergerie-airbnb-etapes"],
+  "site-internet-services-a-domicile": ["devenir-paysagiste-jardinier-a-son-compte"]}
 def guide(p):
     from articles import ARTICLES
     g = GUIDES.get(p.get("k"))
