@@ -804,3 +804,20 @@ _add("site-internet-concession-moto", [
 ],[
   ("Faut-il un contrôle technique pour vendre une moto d'occasion à un particulier ?", "Oui, si elle a plus de 5 ans : vous remettez à l'acheteur le procès-verbal d'un contrôle technique de moins de 6 mois à la date de sa demande de carte grise. Une moto de moins de 5 ans peut être vendue à un particulier sans contrôle."),
 ])
+
+# 01/12/2026 (tâche de nuit) : auto-école, évaluation, contrat et affichage des prix (sources : entreprendre.service-public.gouv.fr F33785, vérifiée le 21/02/2026 ;
+# inc-conso.fr « Auto-école : tout savoir avant de vous inscrire », vérifiée le 14/01/2025 ; inc-conso.fr « la remise d'un contrat type est obligatoire », 19/06/2020 ;
+# code de la route L213-2 et R213-3, arrêté du 19 juin 1987 modifié)
+_add("site-internet-auto-ecole", [
+  ("Évaluation de départ et contrat : ce que le site doit annoncer", [
+    "Avant toute inscription, l'élève passe une évaluation de départ, sur simulateur dans vos locaux ou au volant d'une voiture de l'auto-école. Elle est obligatoire et doit avoir lieu avant la signature du contrat. Elle ne l'engage pas : elle sert à estimer le nombre d'heures dont il aura besoin.",
+    "L'inscription se fait ensuite par un contrat écrit, conclu en agence ou à distance, conforme au contrat type prévu par la réglementation. Il reprend notamment le résultat de l'évaluation, le nombre d'heures prévu, le programme, le prix de chaque prestation, le calendrier de paiement et les conditions de résiliation.",
+    "Le site peut présenter ces étapes dans l'ordre : réserver l'évaluation, recevoir l'estimation, signer le contrat. Un futur élève qui comprend le parcours avant de venir pose moins de questions et arrive mieux préparé."]),
+  ("Prix et publicité : les règles propres aux auto-écoles", [
+    "Les tarifs sont libres, mais leur présentation est encadrée. En agence, un tableau visible et lisible de l'extérieur indique pour chaque prestation son nom, sa durée et son prix TTC, ainsi que le contenu et le prix global de vos forfaits.",
+    "Toute publicité, quel que soit le support, donne le nom, l'adresse et le numéro d'agrément préfectoral de l'auto-école. Pour un forfait, elle précise la répartition des heures entre code et conduite, les frais administratifs compris (inscription, dossier, présentation à l'examen) et ce qui n'est pas inclus. Le modèle prévoit ces informations en pied de page et sur chaque fiche de formation.",
+    "Certains frais ne peuvent pas être facturés, comme le transfert du dossier d'un élève vers une autre auto-école. Inutile donc de les faire figurer dans votre grille de prix."]),
+],[
+  ("L'évaluation de départ est-elle obligatoire avant l'inscription ?", "Oui. Elle se fait sur simulateur ou en voiture, avant la signature du contrat, et n'engage pas l'élève. Le site peut proposer de la réserver directement."),
+  ("Mon numéro d'agrément doit-il apparaître sur mon site ?", "Oui : toute publicité, quel que soit le support, doit indiquer le nom, l'adresse et le numéro d'agrément préfectoral de l'auto-école. Le modèle l'affiche en pied de page."),
+])
