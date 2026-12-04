@@ -1070,7 +1070,7 @@ def money_map():
             if g in slugs and g not in m: m[g] = p
     return m
 
-AUTHOR = {"@type":"Person","name":"Anthony Doche","url":SITE+"/a-propos/","jobTitle":"Fondateur de MyCreativeSite"}
+AUTHOR = {"@type":"Person","name":"Anthony","url":SITE+"/a-propos/","jobTitle":"Fondateur de MyCreativeSite"}
 
 def build_blog():
     from articles import ARTICLES
@@ -1084,7 +1084,7 @@ def build_blog():
         url = f"{SITE}/conseils/{a['slug']}/"
         others = "".join(f'<a href="/conseils/{o["slug"]}/">{e(o["title"])}</a>' for o in ARTICLES if o is not a)
         body = f'''<div class="wrap crumbs"><a href="/">Accueil</a> › <a href="/conseils/">Conseils</a></div>
-<article class="wrap art"><h1>{e(a["title"])}</h1><p class="date">Publié le {datetime.date.fromisoformat(a["date"]).strftime("%d/%m/%Y")}{(" · mis à jour le " + datetime.date.fromisoformat(a["updated"]).strftime("%d/%m/%Y")) if a.get("updated") else ""} · par <a href="/a-propos/">Anthony Doche</a>, MyCreativeSite</p>
+<article class="wrap art"><h1>{e(a["title"])}</h1><p class="date">Publié le {datetime.date.fromisoformat(a["date"]).strftime("%d/%m/%Y")}{(" · mis à jour le " + datetime.date.fromisoformat(a["updated"]).strftime("%d/%m/%Y")) if a.get("updated") else ""} · par <a href="/a-propos/">Anthony</a>, MyCreativeSite</p>
 {top}{"".join(render_block(b) for b in a["body"])}
 <h2>À lire aussi</h2><div class="links">{others}</div></article>'''
         ld = [{"@context":"https://schema.org","@type":"Article","headline":a["title"],"description":a["desc"],"datePublished":a["date"],"dateModified":a.get("updated",a["date"]),
@@ -1264,7 +1264,7 @@ ABOUT_BODY = """<div class="wrap crumbs"><a href="/">Accueil</a> › À propos</
 <h1>À propos de MyCreativeSite</h1>
 <p>MyCreativeSite crée des sites internet clés en main pour les artisans, les commerçants et les indépendants : chauffeurs VTC, garages, restaurants, coiffeurs, artisans du bâtiment, professions de santé… Le principe est simple : vous choisissez un modèle pensé pour votre métier, vous le voyez déjà rempli avec votre nom avant de payer, et il est en ligne en 48 heures, hébergement et nom de domaine compris.</p>
 <h2>Qui est derrière le site</h2>
-<p>MyCreativeSite est un service de la société <b>iDream Lab</b> (SASU, SIREN 130 813 744, RCS de Cannes), installée au 34 rue Borniol, à Cannes. Elle est dirigée par <b>Anthony Doche</b>, son fondateur.</p>
+<p>MyCreativeSite est un service de la société <b>iDream Lab</b> (SASU, SIREN 130 813 744, RCS de Cannes), installée au 34 rue Borniol, à Cannes. Elle est dirigée par <b>Anthony</b>, son fondateur.</p>
 <p>Anthony est d'abord un chef d'entreprise local : il dirige une société de chauffeur privé sur la Côte d'Azur. C'est là qu'il a vu le problème que MyCreativeSite résout : les petites entreprises dépendent de plateformes qui prennent une commission sur chaque client, alors qu'un site à leur nom, bien placé sur Google, leur amène des clients en direct. Les agences demandent souvent plusieurs milliers d'euros et des semaines de délai ; les outils à faire soi-même prennent des soirées entières. MyCreativeSite se place entre les deux.</p>
 <h2>Notre façon de travailler</h2>
 <ul><li><b>Un modèle par métier</b> : chaque modèle est écrit pour un métier précis (rendez-vous atelier pour un garage, réservation pour un VTC, carte pour un restaurant), pas un thème passe-partout.</li>
@@ -1279,7 +1279,7 @@ ABOUT_BODY = """<div class="wrap crumbs"><a href="/">Accueil</a> › À propos</
 PRIVACY_BODY = """<div class="wrap crumbs"><a href="/">Accueil</a> › Confidentialité</div>
 <article class="wrap art">
 <h1>Politique de confidentialité</h1>
-<p>Cette page explique quelles données personnelles MyCreativeSite utilise, pourquoi, combien de temps, et comment exercer vos droits. Le responsable de traitement est <b>iDream Lab</b>, SASU, 34 rue Borniol, 06400 Cannes (SIREN 130 813 744), représentée par Anthony Doche, son président. Contact : <b>contact@mycreativesite.fr</b>.</p>
+<p>Cette page explique quelles données personnelles MyCreativeSite utilise, pourquoi, combien de temps, et comment exercer vos droits. Le responsable de traitement est <b>iDream Lab</b>, SASU, 34 rue Borniol, 06400 Cannes (SIREN 130 813 744), représentée par son président. Contact : <b>contact@mycreativesite.fr</b>.</p>
 <h2>1. Clients et personnes qui commandent un site</h2>
 <p>Quand vous remplissez le formulaire de commande ou utilisez votre espace client, nous recevons le nom de votre entreprise, votre ville, votre téléphone, votre e-mail et les contenus que vous ajoutez à votre site. Ces données servent à créer et faire fonctionner votre site, à vous facturer et à vous assister.</p>
 <ul><li><b>Base légale</b> : l'exécution du contrat (ou des mesures précontractuelles si vous n'avez pas encore commandé).</li>
@@ -1320,7 +1320,7 @@ def build_trust():
           {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
            {"@type":"ListItem","position":1,"name":"Accueil","item":SITE+"/"},{"@type":"ListItem","position":2,"name":"À propos","item":url}]}]
     os.makedirs("a-propos", exist_ok=True)
-    open("a-propos/index.html","w").write(shell("À propos de MyCreativeSite", "Qui est derrière MyCreativeSite : iDream Lab, société cannoise fondée par Anthony Doche, qui crée des sites clés en main pour artisans, commerçants et indépendants.", url, ld, ABOUT_BODY))
+    open("a-propos/index.html","w").write(shell("À propos de MyCreativeSite", "Qui est derrière MyCreativeSite : iDream Lab, société cannoise fondée par Anthony, qui crée des sites clés en main pour artisans, commerçants et indépendants.", url, ld, ABOUT_BODY))
     url = SITE + "/confidentialite/"
     ld = [{"@context":"https://schema.org","@type":"WebPage","name":"Politique de confidentialité","url":url,"inLanguage":"fr-FR"}]
     os.makedirs("confidentialite", exist_ok=True)
