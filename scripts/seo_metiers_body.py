@@ -733,7 +733,7 @@ BODY["creation-site-internet-cannes"] = [
     "Le reste de l'année, ce sont surtout les habitants de l'agglomération qui vous font vivre. Ils cherchent « près de chez moi » ou tapent votre métier suivi de leur commune. Votre site indique clairement les communes où vous travaillez, de Cagnes-sur-Mer à Mandelieu-la-Napoule, pour ressortir sur ces recherches.",
     "Nous travaillons à distance, ce qui permet de garder des prix bas, mais nous sommes à Cannes si vous préférez en parler de vive voix."]),
   ("Déjà des sites en ligne sur la Côte d'Azur", [
-    "Parmi nos réalisations, un chauffeur privé basé à Cannes qui couvre Nice, Monaco et Saint-Tropez, avec réservation en ligne et site en quatre langues. Vous pouvez lire son histoire, et celle de nos autres projets, sur la page <a href=\"/realisations/\">Réalisations</a>."]),
+    "Parmi nos réalisations, un chauffeur privé basé à Cannes qui couvre la Côte d'Azur et Paris, avec réservation en ligne et site en six langues. Vous pouvez lire son histoire, et celle de nos autres projets, sur la page <a href=\"/realisations/\">Réalisations</a>."]),
 ]
 
 # 17/11/2026 (passage SEO) : titres alignés sur les requêtes vues dans la Search Console + une section chacun

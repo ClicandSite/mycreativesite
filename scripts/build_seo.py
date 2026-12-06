@@ -1335,10 +1335,10 @@ def build_trust():
 
 # 16/11/2026 : page Réalisations racontée (au départ / ce que nous avons fait / où ça en est), idée reprise d'Onisite
 REAL = [
-  dict(name="Elite Prestige Services", tag="Chauffeur privé · Côte d'Azur", url="https://www.elite-prestige-services.fr/", host="elite-prestige-services.fr", img="ref-eps",
-       intro="Une société de chauffeur privé basée à Cannes, qui couvre Nice, Monaco, Saint-Tropez et toute la Côte d'Azur.",
+  dict(name="Elite Prestige Services", tag="Chauffeur privé · Côte d'Azur et Paris", url="https://www.elite-prestige-services.fr/", host="elite-prestige-services.fr", img="ref-eps",
+       intro="Une société de chauffeur privé basée à Cannes, qui couvre Nice, Monaco, Saint-Tropez et toute la Côte d'Azur, et désormais Paris.",
        depart="Le site tournait sur WordPress, avec une extension de réservation, un constructeur de pages, une boutique et une extension de traduction empilés les uns sur les autres. Chaque mise à jour devenait un risque : une évolution de Google Maps avait par exemple cassé le dessin des zones de prise en charge.",
-       fait=["Un site neuf, rapide sur mobile, en quatre langues pour la clientèle étrangère.",
+       fait=["Un site neuf, rapide sur mobile, en six langues pour la clientèle étrangère.",
              "Une réservation en quelques étapes : trajet, date et heure, choix du véhicule, récapitulatif, paiement en ligne par carte avec Stripe.",
              "Des forfaits clairs pour les aéroports, les gares, les stations de ski et les grands événements de la Côte d'Azur (Festival de Cannes, Grand Prix de Monaco…).",
              "Un espace d'administration pensé pour le téléphone : devis, paiements, partenaires (hôtels, conciergeries) et répartition des courses.",
@@ -1371,7 +1371,7 @@ def build_realisations():
         cards += f"""<section style="margin:36px 0 10px">
 <h2>{e(r["name"])}</h2>
 <p style="color:var(--muted);margin-top:-4px">{e(r["tag"])}</p>
-<a href="{r["url"]}" target="_blank" rel="noopener" style="display:block;margin:14px 0 16px"><img src="/img/{r["img"]}-d.jpg?v=2" width="960" height="600" loading="lazy" alt="Page d'accueil du site {e(r["name"])}" style="width:100%;height:auto;border-radius:12px;border:1px solid var(--line,#e6e6e9)"></a>
+<a href="{r["url"]}" target="_blank" rel="noopener" style="display:block;margin:14px 0 16px"><img src="/img/{r["img"]}-d.jpg?v=3" width="960" height="600" loading="lazy" alt="Page d'accueil du site {e(r["name"])}" style="width:100%;height:auto;border-radius:12px;border:1px solid var(--line,#e6e6e9)"></a>
 <p>{e(r["intro"])}</p>
 <h3>Au départ</h3><p>{e(r["depart"])}</p>
 <h3>Ce que nous avons fait</h3><ul>{li}</ul>
