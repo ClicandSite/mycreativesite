@@ -821,3 +821,64 @@ _add("site-internet-auto-ecole", [
   ("L'évaluation de départ est-elle obligatoire avant l'inscription ?", "Oui. Elle se fait sur simulateur ou en voiture, avant la signature du contrat, et n'engage pas l'élève. Le site peut proposer de la réserver directement."),
   ("Mon numéro d'agrément doit-il apparaître sur mon site ?", "Oui : toute publicité, quel que soit le support, doit indiquer le nom, l'adresse et le numéro d'agrément préfectoral de l'auto-école. Le modèle l'affiche en pied de page."),
 ])
+
+def _addx(slug, sections, faq):
+    BODY_EXTRA[slug] = BODY_EXTRA.get(slug, []) + sections
+    FAQ_EXTRA[slug] = FAQ_EXTRA.get(slug, []) + faq
+
+# 07/12/2026 (Anthony : « Allez go ») : les 5 pages les plus vues dans la Search Console (28 j) renforcées.
+# Sources : economie.gouv.fr (médiation de la consommation ; DGCCRF fiches « Véhicule automobile : réparation » et « Taxis, VTC, motos-pros » ;
+# démarchage / contrats hors établissement), entreprendre.service-public.gouv.fr F33338, décret n° 2020-1663 (art. R. 4321-67-1 CSP), MACSF (art. R. 4321-98 CSP),
+# ffbatiment.fr (droit de rétractation), réponse ministérielle QE 37671 (code du tourisme R. 231-1-4, prix total communiqué à la réservation).
+_add("site-internet-vtc", [
+  ("Créer son site de VTC : le prix annoncé avant la course", [
+    "Un VTC ne travaille que sur réservation préalable : il ne peut pas être hélé dans la rue ni stationner à la recherche de clients. Votre site est donc l'endroit où la course commence vraiment.",
+    "Le prix d'un VTC est libre. Il peut être forfaitaire et annoncé au moment de la réservation, ou calculé selon la durée et la distance. Pour une clientèle directe, le forfait annoncé à l'avance est l'argument le plus simple : le client sait ce qu'il paiera, et vous évitez toute discussion à l'arrivée.",
+    "Le formulaire du site demande ce qu'il faut pour chiffrer juste : adresses de départ et d'arrivée, date, heure, nombre de passagers et de valises, numéro de vol pour un aéroport. Vous confirmez le prix, et la réservation écrite vous sert de justificatif en cas de contrôle."]),
+  ("Ce qu'un client vérifie avant de réserver un chauffeur qu'il ne connaît pas", [
+    "Une vraie adresse et un numéro qui répond, des photos du véhicule réel plutôt que des images de catalogue, les moyens de paiement acceptés, la possibilité d'avoir une facture au nom de son entreprise, et ce qui se passe en cas de retard de vol ou d'annulation.",
+    "Chacun de ces points a sa place sur le site. Un client qui trouve ses réponses sans avoir à appeler réserve plus facilement, surtout un étranger qui préfère écrire."]),
+], [
+  ("Comment créer un site internet de chauffeur VTC ?", "Choisissez le modèle VTC, remplissez votre nom, votre ville, votre véhicule et vos forfaits : vous voyez votre maquette gratuitement, puis le site est en ligne en 48 heures, avec un formulaire de réservation à l'avance."),
+])
+
+_addx("site-internet-kinesitherapeute", [
+  ("Ce qu'un kiné peut dire sur son site depuis 2020", [
+    "Depuis le décret du 22 décembre 2020, le masseur-kinésithérapeute est libre de communiquer au public par tout moyen, y compris sur un site internet, des informations qui aident le patient à choisir son praticien : vos compétences, vos pratiques, votre parcours, vos conditions d'exercice.",
+    "L'information doit rester loyale, honnête et ne pas induire le patient en erreur : pas de promesse de guérison, pas de comparaison avec vos confrères. Le modèle est rédigé dans cet esprit, avec des textes que vous adaptez à votre cabinet.",
+    "Un kiné qui présente son activité au public, notamment sur un site, doit aussi y donner une information sur ses honoraires et les modes de paiement acceptés. Le modèle prévoit cette rubrique : conventionnement, dépassements éventuels, tiers payant, moyens de paiement."]),
+  ("Prise de rendez-vous : votre site et votre agenda en ligne", [
+    "Si vous utilisez déjà un agenda en ligne, le bouton « Prendre rendez-vous » du site y renvoie directement. Sinon, le formulaire de demande arrive par mail et vous rappelez le patient. Dans les deux cas, le patient trouve en premier ce qu'il cherche : vos horaires, l'accès au cabinet et si vous prenez de nouveaux patients."]),
+], [
+  ("Un kinésithérapeute a-t-il le droit d'avoir un site internet ?", "Oui. Depuis le décret du 22 décembre 2020, il peut communiquer au public par tout moyen, y compris un site, des informations loyales et utiles au choix du patient. Le site doit aussi informer sur les honoraires et les modes de paiement."),
+])
+
+_addx("site-internet-garage", [
+  ("Taux horaire et forfaits : ce que le garage doit afficher", [
+    "Un garage doit afficher, à l'entrée et dans l'espace d'accueil, son taux horaire de main-d'œuvre TTC et le prix TTC de ses forfaits, avec la possibilité pour le client de consulter le détail de ce que chaque forfait comprend. Lors de ses contrôles, la DGCCRF relève souvent des tarifs manquants pour des prestations pourtant facturées, comme le diagnostic ou le gardiennage.",
+    "Reprendre ces prix sur votre site, c'est rassurer le client avant même qu'il appelle : vidange, distribution, freins, climatisation, pneus, avec le prix « à partir de ». Vous les mettez à jour vous-même depuis votre espace client."]),
+  ("Ordre de réparation, devis, pièces : expliquer votre façon de travailler", [
+    "Avant toute réparation, un ordre de réparation décrit les travaux, l'état du véhicule et un coût estimatif. Le devis, quand le client le demande, détaille les travaux, la main-d'œuvre, les pièces, les délais et sa durée de validité.",
+    "Le site peut présenter ces étapes simplement, et indiquer que vous proposez des pièces issues de l'économie circulaire quand c'est possible. Un client qui comprend comment vous travaillez arrive plus confiant, et la demande de rendez-vous en ligne vous donne déjà l'immatriculation, le kilométrage et le motif."]),
+], [
+  ("Mon garage doit-il afficher ses tarifs sur son site ?", "L'obligation d'affichage du taux horaire et des forfaits TTC vise d'abord l'atelier (entrée et accueil). Les reprendre sur le site n'est pas imposé, mais c'est ce que les clients regardent en premier avant d'appeler."),
+])
+
+_add("site-internet-artisan-batiment", [
+  ("Devis signé chez le client : le délai de rétractation", [
+    "Quand un particulier signe votre devis chez lui, en votre présence, c'est un contrat conclu hors établissement. Il dispose alors de 14 jours pour se rétracter, et vous devez lui remettre le formulaire de rétractation avec le devis. Si vous ne l'informez pas de ce droit, le délai est prolongé et il peut se rétracter même après les travaux.",
+    "Les travaux d'entretien ou de réparation à faire en urgence chez le client, à sa demande expresse, font exception. Le site peut l'expliquer dans vos conditions, ce qui évite les malentendus au moment de l'acompte."]),
+  ("Le médiateur de la consommation, une mention souvent oubliée", [
+    "Tout professionnel qui travaille pour des particuliers doit leur permettre de recourir gratuitement à un médiateur de la consommation, et afficher le nom et l'adresse du site internet de ce médiateur sur son site, ses conditions générales et ses devis. Le bâtiment n'y échappe pas, et l'absence de cette mention peut être sanctionnée par une amende.",
+    "Les mentions légales du modèle prévoient la place pour votre médiateur, à côté de votre SIRET et de votre assurance décennale."]),
+], [
+  ("Mon client peut-il annuler un devis signé chez lui ?", "Oui, dans les 14 jours si le devis a été signé à son domicile en votre présence (contrat hors établissement), sauf travaux urgents qu'il a lui-même demandés. Le formulaire de rétractation doit être joint au devis."),
+])
+
+BODY["creation-site-internet-cannes"] += [
+  ("Sortir sur « votre métier + Cannes »", [
+    "Pour un commerce ou un artisan, la recherche qui rapporte est simple : le métier suivi de la ville, ou « près de moi ». Google compare alors les pages qui parlent vraiment de ce métier à cet endroit. Un site qui indique votre adresse, vos horaires, les communes où vous intervenez et ce que vous faites, page par page, a une longueur d'avance sur une simple fiche ou un compte Instagram.",
+    "Chaque modèle MyCreativeSite est construit pour ça : une page par service, votre ville et votre zone dans les titres, vos coordonnées lisibles par Google, et un site rapide sur téléphone. Vous ajoutez vos réalisations au fil de l'eau, ce qui montre à Google que le site est vivant."]),
+  ("Cagnes-sur-Mer, Antibes, Grasse : la même méthode", [
+    "Les mêmes règles valent pour toute la Côte d'Azur. Un plombier de Cagnes-sur-Mer, une esthéticienne d'Antibes ou un paysagiste de Grasse ont intérêt à nommer leur commune et celles d'à côté, plutôt qu'à se présenter comme « sur la Côte d'Azur » en général : c'est ce que tapent leurs clients."]),
+]
