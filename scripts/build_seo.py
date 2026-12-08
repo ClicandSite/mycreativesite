@@ -847,7 +847,7 @@ AVANT_PLUS = {"site-internet-restaurant": ["ouvrir-un-fast-food-snack-etapes", "
   "site-internet-garage": ["ouvrir-centre-controle-technique-etapes"],
   "site-internet-evenementiel": ["devenir-wedding-planner-etapes"], "site-internet-chambres-d-hotes-gite": ["creer-conciergerie-airbnb-etapes"],
   "site-internet-services-a-domicile": ["devenir-paysagiste-jardinier-a-son-compte"],
-  "site-internet-plombier-electricien": ["devenir-electricien-a-son-compte-etapes"]}
+  "site-internet-plombier-electricien": ["devenir-electricien-a-son-compte-etapes", "devenir-plombier-a-son-compte-etapes"]}
 def guide(p):
     from articles import ARTICLES
     g = GUIDES.get(p.get("k"))
