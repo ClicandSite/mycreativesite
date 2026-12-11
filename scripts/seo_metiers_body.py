@@ -822,6 +822,21 @@ _add("site-internet-auto-ecole", [
   ("Mon numéro d'agrément doit-il apparaître sur mon site ?", "Oui : toute publicité, quel que soit le support, doit indiquer le nom, l'adresse et le numéro d'agrément préfectoral de l'auto-école. Le modèle l'affiche en pied de page."),
 ])
 
+# 11/12/2026 (tâche de nuit) : location de bateaux, permis, sorties avec skipper, registre et sécurité (sources : mer.gouv.fr
+# « Le permis plaisance » MAJ 07/09/2023, « Règles de sécurité pour les loisirs nautiques en mer » MAJ 18/12/2023,
+# « La réglementation des navires de plaisance professionnelle en mer » MAJ 12/05/2023)
+_add("site-internet-location-bateau", [
+  ("Permis ou pas : ce que la fiche de chaque bateau doit dire", [
+    "Le permis plaisance est exigé pour conduire un bateau à moteur dont la puissance dépasse 4,5 kW, soit 6 chevaux. En mer, l'option côtière permet de naviguer jusqu'à 6 milles d'un abri ; sur les lacs et les rivières, c'est l'option eaux intérieures qui compte.",
+    "Indiquez donc la puissance du moteur sur chaque fiche, avec la mention « sans permis » ou « permis côtier exigé ». Le client sait tout de suite ce qu'il peut louer, et vous évitez les réservations que vous devrez refuser au ponton. Précisez aussi les documents à présenter au départ : pièce d'identité, permis, caution.",
+    "Si vous proposez des sorties avec un pilote à bord, la règle n'est pas la même. Transporter des passagers contre paiement se fait sur un navire déclaré à utilisation commerciale, approuvé par un centre de sécurité des navires, avec un capitaine titulaire au minimum du brevet de capitaine 200. Le site présente alors ces sorties à part, comme un service distinct de la location simple."]),
+  ("Sécurité et entretien : ce que vos clients doivent savoir avant de partir", [
+    "Un loueur doit remplir et viser chaque année le registre de vérification spéciale de chaque bateau loué. La vérification engage sa responsabilité. Le chef de bord doit avoir pris connaissance de ce registre avant de prendre la mer, et sur un bateau habitable il doit pouvoir être présenté en mer aux agents de contrôle.",
+    "Votre page « Préparer la sortie » peut rappeler les règles simples que l'administration met en avant : un gilet ou une aide à la flottabilité pour chaque personne, le plein avant de partir, et une vitesse inférieure à 5 nœuds (10 km/h) à moins de 300 mètres du rivage, en passant par les chenaux balisés. Ces rappels, lus avant d'arriver, rendent le briefing plus court et montrent votre sérieux."]),
+],[
+  ("Faut-il le permis pour louer un bateau à moteur ?", "Oui dès que le moteur dépasse 4,5 kW (6 chevaux). Le modèle indique la puissance et la mention « sans permis » ou « permis exigé » sur chaque fiche bateau."),
+])
+
 def _addx(slug, sections, faq):
     BODY_EXTRA[slug] = BODY_EXTRA.get(slug, []) + sections
     FAQ_EXTRA[slug] = FAQ_EXTRA.get(slug, []) + faq
