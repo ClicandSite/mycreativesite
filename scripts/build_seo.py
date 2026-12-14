@@ -839,7 +839,8 @@ AVANT = {"site-internet-vtc": "devenir-chauffeur-vtc-etapes", "site-internet-tax
   "site-internet-traiteur": "devenir-traiteur-etapes", "site-internet-creation-entreprise": "creer-son-entreprise-checklist",
   "site-internet-auto-entrepreneur": "auto-entrepreneur-site-internet",
   "site-internet-bijouterie": "ouvrir-une-bijouterie-etapes", "site-internet-infirmier-liberal": "devenir-infirmier-liberal-etapes",
-  "site-internet-kinesitherapeute": "devenir-kinesitherapeute-liberal-etapes"}
+  "site-internet-kinesitherapeute": "devenir-kinesitherapeute-liberal-etapes",
+  "site-internet-veterinaire": "ouvrir-cabinet-veterinaire-etapes"}
 AVANT_PLUS = {"site-internet-restaurant": ["ouvrir-un-fast-food-snack-etapes", "ouvrir-un-food-truck-etapes", "ouvrir-un-bar-etapes"],
   "site-internet-traiteur": ["devenir-chef-a-domicile-etapes"],
   "site-internet-coiffeur-institut-beaute": ["ouvrir-un-barbershop-etapes", "ouvrir-institut-de-beaute-etapes", "devenir-prothesiste-ongulaire-onglerie"],
