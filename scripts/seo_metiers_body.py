@@ -897,3 +897,21 @@ BODY["creation-site-internet-cannes"] += [
   ("Cagnes-sur-Mer, Antibes, Grasse : la même méthode", [
     "Les mêmes règles valent pour toute la Côte d'Azur. Un plombier de Cagnes-sur-Mer, une esthéticienne d'Antibes ou un paysagiste de Grasse ont intérêt à nommer leur commune et celles d'à côté, plutôt qu'à se présenter comme « sur la Côte d'Azur » en général : c'est ce que tapent leurs clients."]),
 ]
+
+# 15/12/2026 (nuit) : tourisme et loisirs. Sources : bpifrance-creation.fr (EAPS, MAJ 30/09/2026 ; agent de voyages, MAJ 11/08/2025),
+# entreprendre.service-public.gouv.fr A18276 (affiche Signal-sports), F38895 (guide-conférencier, vérifié 21/02/2026), F23455 (vente en ligne, vérifié 19/06/2026), entreprises.gouv.fr (FAQ guidage).
+_addx("site-internet-tourisme-loisirs", [
+  ("Kayak, plongée, parapente : diplômes et affichage obligatoire", [
+    "Si vous organisez une activité physique ou sportive, vous exploitez en principe un « établissement d'activités physiques et sportives », même sans salle : un bateau ou un parapente peut suffire. Toute personne payée pour enseigner, animer ou encadrer doit avoir un diplôme ou un certificat reconnu par le Code du sport. Un contrat d'assurance doit aussi couvrir votre responsabilité civile, celle de votre équipe et celle des participants.",
+    "Sur place, vous affichez à la vue de tous les diplômes et les cartes professionnelles des encadrants, l'attestation d'assurance, les règles d'hygiène et de sécurité et un tableau des secours avec les numéros à appeler. Depuis novembre 2025, il faut y ajouter une affiche papier, au format A3, sur les moyens de signaler des violences dans le sport.",
+    "Cet affichage concerne le lieu d'accueil, pas le site. Mais présenter chaque moniteur avec sa photo, son diplôme et ses années de pratique répond à la première question d'un parent : qui va s'occuper de mes enfants ?"]),
+  ("Guide-conférencier : la carte professionnelle à mettre en avant", [
+    "Le métier de guide-conférencier est réglementé : il faut une carte professionnelle, délivrée gratuitement par le préfet sur diplôme. Elle est permanente. Les agences et autres opérateurs de voyages doivent faire appel à un titulaire de cette carte pour les visites commentées dans les musées de France et les monuments historiques.",
+    "Si vous l'avez, dites-le dès l'accueil du site, avec vos langues et vos spécialités, qui peuvent figurer sur la carte. C'est ce qu'une agence vérifie avant de vous confier un groupe. Si vous ne l'avez pas, ne vous présentez pas comme guide-conférencier : exercer contre rémunération sans la carte expose à une amende."]),
+  ("Annulation, météo, report : écrire la règle avant la réservation", [
+    "Pour un achat en ligne, un particulier a normalement 14 jours pour changer d'avis. Les activités de loisirs prévues à une date déterminée font exception : le client qui réserve une sortie pour samedi ne dispose pas de ce délai. Vos conditions doivent le lui dire avant qu'il réserve.",
+    "À vous ensuite de fixer une règle simple, et de l'écrire sur la page de chaque activité : jusqu'à quand on peut annuler, ce qui se passe si vous annulez à cause du vent ou de l'orage, comment se fait le report. Une règle lisible en trois lignes évite la plupart des discussions.",
+    "Si vous vendez aussi des forfaits touristiques, vous devez être immatriculé au registre des opérateurs de voyages et de séjours, tenu par Atout France. Le nom et l'adresse de votre garant et de votre assureur ont alors leur place sur le site."]),
+], [
+  ("Mon client peut-il annuler une activité réservée en ligne ?", "Le délai de rétractation de 14 jours ne s'applique pas aux activités de loisirs prévues à une date déterminée. Ce sont donc vos conditions d'annulation qui comptent : elles doivent être claires et visibles avant la réservation."),
+])
