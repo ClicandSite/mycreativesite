@@ -915,3 +915,19 @@ _addx("site-internet-tourisme-loisirs", [
 ], [
   ("Mon client peut-il annuler une activité réservée en ligne ?", "Le délai de rétractation de 14 jours ne s'applique pas aux activités de loisirs prévues à une date déterminée. Ce sont donc vos conditions d'annulation qui comptent : elles doivent être claires et visibles avant la réservation."),
 ])
+
+# 18/12/2026 (nuit) : page fleuriste (l'une des plus courtes) enrichie.
+# Sources : service-public.gouv.fr F10485 (exceptions au droit de rétractation, prolongation de 12 mois),
+# entreprendre.service-public.gouv.fr F23455 (informations avant commande, livraison sous 30 jours à défaut de date, bouton de commande)
+# et F34344 (affichage des prix en vitrine et en boutique, amendes 3 000 € / 15 000 €).
+_addx("site-internet-fleuriste", [
+  ("Vendre des fleurs en ligne : ce que vos conditions doivent dire", [
+    "Pour un achat à distance, un particulier a en principe 14 jours pour changer d'avis. Les fleurs coupées entrent dans les exceptions : la loi exclut les biens qui se détériorent ou se périment rapidement, et aussi les créations faites sur mesure ou nettement personnalisées, comme une composition de deuil avec un ruban écrit.",
+    "Cette exception ne joue pas toute seule : vous devez dire au client, avant qu'il valide, que le droit de rétractation ne s'applique pas. Sans cette information, le délai peut être prolongé jusqu'à 12 mois. Une plante en pot ou un vase vendu seul ne sont pas forcément concernés : écrivez la règle produit par produit si vous vendez les deux.",
+    "Avant la commande, le client doit aussi connaître le prix total TTC et la date ou le délai de livraison. Si aucune date n'est indiquée, la livraison doit avoir lieu au plus tard 30 jours après la commande, ce qui n'a pas de sens pour un bouquet d'anniversaire. Le bouton final doit dire clairement que la commande oblige à payer, par exemple « Commande avec obligation de paiement », et le client reçoit ensuite une confirmation."]),
+  ("Les prix en vitrine et en boutique", [
+    "Un bouquet visible depuis la rue doit avoir un prix lisible sans entrer dans la boutique. À l'intérieur, le prix figure sur le produit ou sur une étiquette juste à côté, en euros TTC. Des bouquets identiques présentés ensemble peuvent partager une seule étiquette. L'oubli coûte cher : jusqu'à 3 000 € d'amende pour un entrepreneur individuel et 15 000 € pour une société.",
+    "Sur le site, la logique est la même : chaque création affiche son prix, ou un prix « à partir de » avec ses tailles, et les frais de livraison apparaissent avant la validation. Un client qui voit le prix tout de suite commande plus facilement, surtout le soir, quand la boutique est fermée."]),
+], [
+  ("Un client peut-il se rétracter après avoir commandé un bouquet en ligne ?", "Non, en principe : les fleurs coupées se détériorent vite et sont exclues du délai de 14 jours, comme les créations personnalisées. Mais vous devez l'indiquer au client avant qu'il valide sa commande, sinon le délai peut être prolongé."),
+])
