@@ -931,3 +931,24 @@ _addx("site-internet-fleuriste", [
 ], [
   ("Un client peut-il se rétracter après avoir commandé un bouquet en ligne ?", "Non, en principe : les fleurs coupées se détériorent vite et sont exclues du délai de 14 jours, comme les créations personnalisées. Mais vous devez l'indiquer au client avant qu'il valide sa commande, sinon le délai peut être prolongé."),
 ])
+
+# 22/12/2026 (nuit) : page boulangerie (l'une des plus courtes) enrichie.
+# Sources : bpifrance-creation.fr, fiche « Boulanger » (MAJ 08/07/2025 : appellation, pain maison, tradition française, levain, affichage du prix du pain, fermeture hebdomadaire) ;
+# entreprendre.service-public.gouv.fr F32192 (allergènes des produits non emballés, vérifiée le 23/10/2025).
+_addx("site-internet-boulangerie", [
+  ("Boulanger, pain maison, tradition : les mots qui ont un sens précis", [
+    "Le mot « boulanger » et l'enseigne « boulangerie » sont réservés à ceux qui pétrissent, font fermenter, façonnent et cuisent eux-mêmes leur pain, sur le lieu de vente. Un point de vente qui cuit des pâtons livrés ne peut pas les utiliser.",
+    "D'autres mentions sont encadrées. Un « pain maison » est entièrement pétri, façonné et cuit sur le lieu de vente. Un « pain de tradition française » n'a jamais été surgelé et ne contient aucun additif. Un pain « au levain » doit respecter des critères d'acidité mesurés dans la mie.",
+    "Ces mots valent aussi sur votre site. Si vous les remplissez, dites-le clairement, pain par pain : c'est un vrai argument face à un terminal de cuisson. Si un produit ne les remplit pas, choisissez un autre nom plutôt que de prendre un risque."]),
+  ("Le prix du pain : ce que la boutique doit afficher", [
+    "Le prix est libre, mais son affichage suit des règles propres au pain. Chaque sorte de pain a un écriteau avec son nom, son poids, son prix à la pièce et, au-dessus de 200 g, son prix au kilo. Une affiche « prix du pain » d'au moins 40 x 30 cm est placée à 2 mètres du sol au plus, et une affiche du même type figure en vitrine, en plus petit si besoin.",
+    "Sur le site, la même clarté aide : le poids et le prix de vos pains principaux, le prix de vos formules du midi, les tailles et les prix de vos gâteaux sur commande. Vous les modifiez vous-même quand vos tarifs changent."]),
+  ("Allergènes : écrits, pas seulement sur demande", [
+    "Pour le pain, les viennoiseries, les pâtisseries, les sandwichs ou les quiches vendus sans emballage, la présence d'allergènes doit être écrite près des produits, de façon visible. Le client ne doit pas avoir à demander ni à chercher. Écrire « allergènes » ne suffit pas : il faut les nommer, par exemple « œufs », « lait », « sésame » ou « fruits à coque ».",
+    "Le site peut reprendre ces informations sur la fiche de chaque gâteau commandé à l'avance. Un parent qui cherche un gâteau d'anniversaire sans fruits à coque pourra vérifier avant d'appeler."]),
+  ("Jour de fermeture et horaires des fêtes", [
+    "Un salarié ne peut pas travailler plus de six jours par semaine, et le jour de fermeture d'une boulangerie peut être fixé par arrêté préfectoral : renseignez-vous auprès de votre chambre de métiers avant de choisir le vôtre.",
+    "Une fois le jour choisi, affichez-le partout de la même façon : sur la porte, sur votre fiche Google et sur le site. Pour Noël, le jour de l'An ou l'Épiphanie, ajoutez vos horaires exceptionnels et la date limite des commandes : ce sont les semaines où les clients cherchent le plus « boulangerie ouverte »."]),
+], [
+  ("Puis-je écrire « pain maison » ou « tradition » sur mon site ?", "Oui, si vos pains remplissent les conditions : pétris, façonnés et cuits sur place pour le pain maison, ni surgelés ni additifs pour la tradition française. Ces mentions ont le même sens sur le site qu'en boutique."),
+])
