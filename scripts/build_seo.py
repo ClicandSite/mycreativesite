@@ -1432,6 +1432,7 @@ def main():
     body404 = f'<div class="wrap" style="padding-block:40px 60px"><h1>Page introuvable</h1><p class="lead" style="color:var(--muted);margin-top:12px">Cette page n\'existe pas ou a été déplacée. Voici nos modèles de site par métier :</p><div class="list">{links}</div><p style="margin-top:24px"><a class="btn" href="/">Retour à l\'accueil</a></p></div>'
     open("404.html", "w").write(shell("Page introuvable", "Cette page n'existe pas.", SITE + "/404.html", [], body404).replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<meta name="robots" content="noindex">', 1))
     print("pages :", len(PAGES) + len(CITIES) + len(INTENT), "· sitemap :", len(urls), "adresses")
+    import bandeau; print("bandeau :", bandeau.apply_all(), "pages")
 
 if __name__ == "__main__":
     main()
