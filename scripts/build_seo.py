@@ -1408,6 +1408,8 @@ def main():
     aide = build_help()
     landing_pages()
     trust = build_trust() + build_realisations()
+    # 24/12/2026 : bandeau appliqué AVANT le calcul des dates du plan du site (sinon toutes les pages semblaient modifiées chaque nuit).
+    import bandeau; bandeau.apply_all()
     urls = [("", "1.0"), ("landing-page/", "0.8")] + [(p["slug"] + "/", "0.8") for p in PAGES + CITIES + INTENT] + [(u, "0.6") for u in blog] + [(u, "0.4") for u in aide] + [(u, "0.3") for u in trust] + [("cgv.html", "0.3")]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     from articles import ARTICLES
