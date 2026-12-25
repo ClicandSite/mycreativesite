@@ -842,7 +842,7 @@ AVANT = {"site-internet-vtc": "devenir-chauffeur-vtc-etapes", "site-internet-tax
   "site-internet-kinesitherapeute": "devenir-kinesitherapeute-liberal-etapes",
   "site-internet-veterinaire": "ouvrir-cabinet-veterinaire-etapes",
   "site-internet-dentiste": "ouvrir-cabinet-dentaire-etapes"}
-AVANT_PLUS = {"site-internet-restaurant": ["ouvrir-un-fast-food-snack-etapes", "ouvrir-un-food-truck-etapes", "ouvrir-un-bar-etapes"],
+AVANT_PLUS = {"site-internet-restaurant": ["ouvrir-un-fast-food-snack-etapes", "ouvrir-un-food-truck-etapes", "ouvrir-un-bar-etapes", "ouvrir-une-pizzeria-etapes"],
   "site-internet-traiteur": ["devenir-chef-a-domicile-etapes"],
   "site-internet-coiffeur-institut-beaute": ["ouvrir-un-barbershop-etapes", "ouvrir-institut-de-beaute-etapes", "devenir-prothesiste-ongulaire-onglerie"],
   "site-internet-location-demenagement": ["creer-entreprise-demenagement-etapes"],
