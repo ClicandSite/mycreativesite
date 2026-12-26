@@ -128,7 +128,7 @@ BODY["site-internet-traiteur"] = [
     "Mariage, baptême, séminaire, buffet d'entreprise, plateaux-repas : le formulaire demande la date, le lieu, le nombre de convives et le type de service (livré, servi, buffet, cocktail). Vous répondez avec un devis précis, envoyé en PDF à votre nom depuis votre espace client.",
     "Vos menus et vos formules sont présentés avec un prix par personne de départ, ce qui filtre les demandes hors budget."]),
   ("Allergènes et informations obligatoires", [
-    "La réglementation impose d'informer le client sur les 14 allergènes majeurs. Le site indique comment vous le faites (carte détaillée, information sur demande) et propose des options pour les régimes particuliers : végétarien, sans gluten, halal, casher si vous les proposez.",
+    "La réglementation impose d'informer le client sur les 14 allergènes majeurs. Le site indique comment vous le faites (allergènes écrits sur la carte ou sur un document que le client consulte librement) et propose des options pour les régimes particuliers : végétarien, sans gluten, halal, casher si vous les proposez.",
     "Votre zone de livraison, les délais de commande et les conditions d'annulation sont clairement indiqués."]),
   ("Les entreprises, une clientèle régulière", [
     "Petits-déjeuners, déjeuners de travail, cocktails de fin d'année : les entreprises commandent souvent et paient bien. Une rubrique leur est dédiée, avec facture et devis rapides."]),
@@ -930,6 +930,23 @@ _addx("site-internet-fleuriste", [
     "Sur le site, la logique est la même : chaque création affiche son prix, ou un prix « à partir de » avec ses tailles, et les frais de livraison apparaissent avant la validation. Un client qui voit le prix tout de suite commande plus facilement, surtout le soir, quand la boutique est fermée."]),
 ], [
   ("Un client peut-il se rétracter après avoir commandé un bouquet en ligne ?", "Non, en principe : les fleurs coupées se détériorent vite et sont exclues du délai de 14 jours, comme les créations personnalisées. Mais vous devez l'indiquer au client avant qu'il valide sa commande, sinon le délai peut être prolongé."),
+])
+
+# 26/12/2026 (nuit) : page traiteur (l'une des plus courtes) enrichie.
+# Sources : service-public.gouv.fr F10485 (exceptions au droit de rétractation : restauration à une date déterminée, biens périssables, vérifiée le 01/01/2026),
+# entreprendre.service-public.gouv.fr F23455 (informations avant commande, CGV qui disent quand la rétractation est exclue, vérifiée le 19/06/2026),
+# F32212 (mention et logo « fait maison », traiteurs compris, vérifiée le 12/12/2025) et F32192 (allergènes écrits, vérifiée le 23/10/2025).
+_addx("site-internet-traiteur", [
+  ("Commandes en ligne : ce que vos conditions doivent dire", [
+    "Pour un achat à distance, un particulier a en principe 14 jours pour changer d'avis. Un traiteur entre souvent dans les exceptions : la loi exclut les services de restauration fournis à une date déterminée, comme un buffet pour un mariage ou un cocktail un samedi précis, et les produits qui se périment rapidement, comme des plateaux ou des plats cuisinés.",
+    "Ce sont donc vos propres conditions qui comptent : acompte, date limite pour confirmer le nombre de convives, frais en cas d'annulation tardive. Vos conditions générales doivent dire dans quels cas le droit de rétractation ne s'applique pas, et le client doit les voir avant de valider.",
+    "Avant la commande, il doit aussi connaître le prix et ce qui est compris : nombre de pièces par personne, service, vaisselle, livraison. Le site présente ces informations sur chaque formule, ce qui évite les discussions la veille de la réception."]),
+  ("Fait maison : une mention que les traiteurs peuvent utiliser", [
+    "La mention et le logo « fait maison » sont facultatifs. Ils signalent un plat cuisiné à partir de produits bruts, c'est-à-dire reçus sans avoir été mélangés ni chauffés. Quelques produits déjà préparés restent admis, comme le pain, les fromages, les pâtes ou le chocolat, mais un plat fait seulement avec ces produits ne peut pas porter la mention.",
+    "Les traiteurs peuvent l'utiliser même si leurs plats sont préparés dans leur cuisine puis servis ailleurs, chez le client ou dans une salle de réception. Si tous vos plats sont faits maison, une seule mention sur la carte suffit. Sinon, elle se place en face de chaque plat concerné.",
+    "Le logo peut figurer sur votre carte, votre vitrine et votre site. Sur une page de menu, c'est un repère simple pour un client qui compare plusieurs devis."]),
+], [
+  ("Un client peut-il annuler sous 14 jours une prestation traiteur réservée en ligne ?", "En principe non : le délai de 14 jours ne s'applique pas à une prestation de restauration prévue à une date déterminée, ni aux produits qui se périment vite. Ce sont vos conditions d'annulation qui s'appliquent, à condition de les avoir indiquées avant la commande."),
 ])
 
 # 22/12/2026 (nuit) : page boulangerie (l'une des plus courtes) enrichie.
