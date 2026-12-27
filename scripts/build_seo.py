@@ -847,7 +847,7 @@ AVANT_PLUS = {"site-internet-restaurant": ["ouvrir-un-fast-food-snack-etapes", "
   "site-internet-coiffeur-institut-beaute": ["ouvrir-un-barbershop-etapes", "ouvrir-institut-de-beaute-etapes", "devenir-prothesiste-ongulaire-onglerie"],
   "site-internet-location-demenagement": ["creer-entreprise-demenagement-etapes"],
   "site-internet-garage": ["ouvrir-centre-controle-technique-etapes"],
-  "site-internet-evenementiel": ["devenir-wedding-planner-etapes"], "site-internet-chambres-d-hotes-gite": ["creer-conciergerie-airbnb-etapes"],
+  "site-internet-evenementiel": ["devenir-wedding-planner-etapes"], "site-internet-chambres-d-hotes-gite": ["creer-conciergerie-airbnb-etapes", "ouvrir-un-gite-meuble-de-tourisme-etapes"],
   "site-internet-services-a-domicile": ["devenir-paysagiste-jardinier-a-son-compte"],
   "site-internet-plombier-electricien": ["devenir-electricien-a-son-compte-etapes", "devenir-plombier-a-son-compte-etapes"],
   "site-internet-masseur-osteopathe-bien-etre": ["devenir-osteopathe-etapes"],
