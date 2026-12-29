@@ -969,3 +969,23 @@ _addx("site-internet-boulangerie", [
 ], [
   ("Puis-je écrire « pain maison » ou « tradition » sur mon site ?", "Oui, si vos pains remplissent les conditions : pétris, façonnés et cuits sur place pour le pain maison, ni surgelés ni additifs pour la tradition française. Ces mentions ont le même sens sur le site qu'en boutique."),
 ])
+
+# 29/12/2026 (nuit) : page bien-être / ostéopathe (la plus courte des pages métiers) enrichie.
+# Sources : MACSF, « Manipulations du rachis cervical : qui peut les faire et à quelles conditions ? » (30/09/2026, art. 3 du décret n° 2007-435) ;
+# bpifrance-creation.fr, fiche « Ostéopathe » (MAJ 16/10/2026 : art. 1, 2 et 14 du décret n° 2007-435, RPPS, assurance RC loi n° 2014-201) ;
+# entreprendre.service-public.gouv.fr F34344 (affichage des prix des prestations de services, vérifiée le 02/07/2024).
+_addx("site-internet-masseur-osteopathe-bien-etre", [
+  ("Ostéopathe : bébés, cervicales et orientation vers le médecin", [
+    "Certains actes demandent l'avis préalable d'un médecin. Chez un nourrisson de moins de 6 mois, les manipulations du crâne, de la face et de la colonne ne sont possibles qu'après un diagnostic médical qui atteste l'absence de contre-indication à l'ostéopathie. La même règle vaut pour les manipulations des cervicales, à tout âge.",
+    "Si vous recevez des bébés, dites-le clairement sur la page qui leur est consacrée : les parents savent qu'il faut d'abord passer chez le médecin, et le formulaire de rendez-vous demande l'âge de l'enfant. Vous évitez un rendez-vous que vous ne pourriez pas assurer.",
+    "Un ostéopathe qui n'est pas médecin oriente aussi le patient vers un médecin quand les symptômes demandent un diagnostic ou un traitement médical, quand ils durent ou s'aggravent, ou quand ils sortent de son champ. Une courte rubrique « quand consulter d'abord son médecin » rassure les patients et montre que vous connaissez vos limites."]),
+  ("Diplôme, enregistrement, assurance : ce que le patient peut vérifier", [
+    "Sur la plaque et sur tous vos documents, l'ostéopathe indique les diplômes qui lui permettent d'exercer. Un professionnel de santé qui pratique aussi l'ostéopathie ajoute ses autres diplômes et titres d'État. Le site reprend les mêmes informations, sur la page « à propos » et en bas de chaque page.",
+    "L'enregistrement se fait au RPPS, l'agence régionale de santé vérifie les informations, et tout changement de situation se déclare en ligne. En libéral, une assurance de responsabilité civile professionnelle est obligatoire."]),
+  ("Vos tarifs : affichés au cabinet et lisibles en ligne", [
+    "Pour vos soins et vos séances, la liste des prestations et leurs prix doit être affichée de façon lisible là où vous recevez vos clients, et visible de l'extérieur. Si votre carte est trop longue pour une affiche, un document unique qui reprend tous les soins peut être remis aux clients. Les prix sont en euros, toutes taxes comprises.",
+    "La règle vaut aussi sur internet : le client doit connaître le prix avant de s'engager, sans avoir à le demander. Pour une intervention en entreprise dont le prix dépend du nombre de participants, vous donnez la façon de le calculer ou un devis détaillé. Si le devis est payant, vous le dites avant de l'établir.",
+    "Sur le site, chaque fiche soin affiche sa durée et son prix. Vous les modifiez vous-même quand vos tarifs changent, et la carte du cabinet et celle du site restent identiques."]),
+], [
+  ("Un ostéopathe peut-il recevoir un bébé de moins de 6 mois ?", "Oui, mais les manipulations du crâne, de la face et de la colonne chez un nourrisson de moins de 6 mois demandent d'abord un diagnostic médical qui atteste l'absence de contre-indication. Le site peut le rappeler aux parents sur la page consacrée aux bébés."),
+])
