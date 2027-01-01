@@ -989,3 +989,24 @@ _addx("site-internet-masseur-osteopathe-bien-etre", [
 ], [
   ("Un ostéopathe peut-il recevoir un bébé de moins de 6 mois ?", "Oui, mais les manipulations du crâne, de la face et de la colonne chez un nourrisson de moins de 6 mois demandent d'abord un diagnostic médical qui atteste l'absence de contre-indication. Le site peut le rappeler aux parents sur la page consacrée aux bébés."),
 ])
+
+# 01/01/2027 (nuit) : page professions libérales (la plus courte des pages métiers) enrichie.
+# Sources : entreprendre.service-public.gouv.fr F37351 (mentions obligatoires d'un site : profession réglementée, activité soumise à autorisation,
+# CGV et prix TTC / HT selon la clientèle, vérifiée le 13/10/2026) ; F33338 (médiation de la consommation : site, CGV et bons de commande,
+# gratuité, réclamation écrite puis saisine dans l'année, litiges de santé exclus, amende 3 000 € / 15 000 €, vérifiée le 16/10/2026) ;
+# art. R111-2 du code de la consommation (en vigueur depuis le 01/01/2023), repris par la fiche DIRECCTE « Information avant contrat »
+# (assurance ou garantie financière : coordonnées de l'assureur ou du garant, couverture géographique).
+_addx("site-internet-profession-liberale", [
+  ("Les mentions propres à une profession réglementée", [
+    "Si votre profession est réglementée, votre site doit indiquer votre titre professionnel, l'État de l'Union européenne qui vous l'a délivré, le nom de l'ordre ou de l'organisme auprès duquel vous êtes inscrit et les règles professionnelles qui s'appliquent à vous. Un architecte, par exemple, indique son titre et son inscription à l'Ordre des architectes.",
+    "Si votre activité demande une autorisation, le site donne aussi le nom et l'adresse de l'autorité qui l'a délivrée. Ces informations s'ajoutent aux mentions de toute entreprise : nom, adresse, numéro d'immatriculation, contact. Le modèle prévoit une page de mentions légales où elles sont toutes réunies, et vous les complétez avec votre numéro d'inscription.",
+    "Quand vous avez une assurance de responsabilité professionnelle ou une garantie financière, le client particulier doit en être informé avant de s'engager, avec les coordonnées de l'assureur ou du garant et la zone géographique couverte. Une ligne en bas de page ou dans vos conditions suffit, et elle rassure."]),
+  ("Particuliers ou entreprises : des règles différentes", [
+    "Beaucoup de professions libérales travaillent à la fois pour des particuliers et pour des entreprises. Pour les particuliers, les conditions générales doivent être accessibles sur le site et les prix sont donnés en euros TTC. Pour les entreprises, les conditions générales ne sont pas obligatoires sur le site, mais vous devez pouvoir les communiquer à qui les demande, avec des prix HT ou la façon de les calculer.",
+    "Si vous avez les deux clientèles, le site peut les séparer : une page pour les particuliers, une page pour les entreprises, chacune avec ses tarifs ou sa méthode de facturation."]),
+  ("Le médiateur de la consommation", [
+    "Tout professionnel qui travaille pour des particuliers doit leur permettre de recourir gratuitement à un médiateur de la consommation en cas de litige. Ses coordonnées figurent sur votre site, dans vos conditions générales et sur vos bons de commande. L'oubli peut coûter jusqu'à 3 000 € d'amende pour un entrepreneur individuel et 15 000 € pour une société.",
+    "Le client doit d'abord vous adresser une réclamation écrite ; il a ensuite un an pour saisir le médiateur. Les litiges entre professionnels ne sont pas concernés, et les soins donnés par un professionnel de santé à ses patients sont exclus de ce dispositif. Renseignez-vous auprès de votre ordre ou de votre chambre : certaines professions ont leur propre médiateur."]),
+], [
+  ("Quelles mentions mettre sur le site d'une profession réglementée ?", "En plus des mentions de toute entreprise : votre titre professionnel, l'État qui vous l'a délivré, votre ordre ou organisme d'inscription et les règles professionnelles qui s'appliquent. Si vous travaillez pour des particuliers, ajoutez les coordonnées de votre médiateur de la consommation."),
+])
